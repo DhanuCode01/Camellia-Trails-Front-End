@@ -6,7 +6,7 @@ import {  IoIosContact } from 'react-icons/io'
 import { IoHomeOutline } from "react-icons/io5";
 import { AiOutlineExclamationCircle } from 'react-icons/ai'
 import { GiPathDistance } from 'react-icons/gi'
-import { FiMenu, FiX } from 'react-icons/fi'
+import { FiMenu, FiX ,FiLogIn  } from 'react-icons/fi'
 
 export default function Header() {
 
@@ -34,6 +34,11 @@ export default function Header() {
       name: 'Instagram',
       url: 'https://www.instagram.com/YOUR_ACCOUNT/',
       image: '/assets/header_pictures/instagram.jpg',
+    },
+    {
+      name: 'Email',
+      url: 'mailto:camelliatrails@gmail.com',
+      image: '/assets/header_pictures/email.jpg',
     },
   ]
 
@@ -90,6 +95,14 @@ export default function Header() {
             </a>
           ))}
         </div>
+                {/* Desktop Login Button */}
+        <Link
+          to="/login"
+          className="hidden md:flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 font-semibold text-white shadow-md transition duration-300 hover:bg-primary hover:scale-105"
+        >
+          <FiLogIn className="text-lg" />
+          <span>Login</span>
+        </Link>
 
         {/* Mobile Menu Button */}{/* md:hidden=Mobile(Hides on desktop.) */}
         <button
@@ -161,6 +174,19 @@ export default function Header() {
           ))}
 
         </nav>
+                {/* Mobile Login Button */}
+        <div className="px-5">
+
+          <Link
+            to="/login"
+            onClick={() => setIsOpen(false)}
+            className="flex w-full items-center justify-center gap-3 rounded-lg bg-accent px-5 py-3 font-semibold text-white shadow-md transition hover:bg-primary"
+          >
+            <FiLogIn className="text-xl" />
+            Login
+          </Link>
+
+        </div>
 
         {/* Sidebar Social Links */}
         <div className="mx-5 border-t pt-6">
