@@ -61,7 +61,7 @@ export default function Login() {
 
           </div>
 
-          {/* Welcome Content */}
+          {/* Welcome Content  */}
           <div className="relative z-10 space-y-6">
 
             <p className="text-sm font-semibold tracking-[0.3em] text-[#D6B66C] uppercase">{/* tracking-[0.3em]- Space between Letters */}
